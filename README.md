@@ -34,11 +34,3 @@ func main() {
 
 </div>
 
-
-<!-- <div align="center">
-<img
-  src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=ayoszdeep&layout=compact&theme=tokyonight&hide_border=true&title_color=58A6FF&text_color=c9d1d9&bg_color=0d1117&langs_count=10&card_width=680&custom_title=Languages&title_size=18&text_size=2"
-  width="100%"
-  alt="Top Languages"
-/>
-</div> -->
